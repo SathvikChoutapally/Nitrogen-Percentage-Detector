@@ -49,4 +49,5 @@ See [`nitrogen_detector.ino`](./nitrogen_detector.ino)
 - Varra Chethan Reddy
 
 ## Report
-Full workshop report with component specs and results: [`report.pdf`](./report.pdf)
+Full workshop report with component specs and results: [`report.pdf`](./Report_N%.pdf)
+
